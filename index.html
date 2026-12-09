@@ -11,35 +11,31 @@
 </head>
 <body class="v-single" data-th="ink">
 <canvas id="sea" aria-hidden="true"></canvas>
-<main id="stage" aria-live="polite">
-  <div id="chap" class="mono"></div>
-  <div id="content"></div>
-</main>
+<div id="leak" aria-hidden="true"></div>
+<div id="ghost" aria-hidden="true"></div>
+<main id="stage" aria-live="polite"><div id="content"></div></main>
+<div id="flare" aria-hidden="true"></div>
 <div id="bar" aria-hidden="true"><i id="bar-i"></i></div>
-
 <nav id="ctrl" aria-label="Điều khiển trình chiếu">
-  <button id="b-prev" aria-label="Moment trước">‹</button>
-  <span id="ctr" class="mono">000 / 000</span>
-  <button id="b-next" aria-label="Moment tiếp theo">›</button>
+  <button id="b-prev" aria-label="Lùi">‹</button>
+  <button id="b-next" aria-label="Tiếp">›</button>
 </nav>
 
 <aside id="pres" aria-label="Bảng điều khiển người thuyết trình">
-  <header>
-    <span id="p-chap" class="mono"></span>
-    <span id="p-ctr" class="mono"></span>
-  </header>
+  <header><span id="p-chap" class="mono"></span><span id="p-ctr" class="mono"></span></header>
   <h2 id="p-title"></h2>
   <p id="p-act" class="mono"></p>
   <h3>Lời dẫn</h3>
   <p id="p-notes"></p>
   <h3>Dữ kiện &amp; nguồn</h3>
   <ul id="p-facts"></ul>
-  <h3>Moment kế tiếp</h3>
+  <h3>Kế tiếp</h3>
   <p id="p-next"></p>
   <div class="row">
-    <button id="p-prev">‹ Trước</button>
+    <button id="p-prev">‹ Lùi</button>
     <button id="p-nextb">Tiếp ›</button>
-    <select id="p-jump" aria-label="Nhảy tới moment"></select>
+    <button id="p-auto">Tự chạy cảnh này (A)</button>
+    <select id="p-jump" aria-label="Nhảy tới"></select>
   </div>
   <div class="row">
     <button id="p-aud">Mở màn hình khán giả</button>
