@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>THUYỀN VÀ BIỂN — Xuân Quỳnh</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=DM+Mono&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="v-single" data-th="ink">
+<canvas id="sea" aria-hidden="true"></canvas>
+<main id="stage" aria-live="polite">
+  <div id="chap" class="mono"></div>
+  <div id="content"></div>
+</main>
+<div id="bar" aria-hidden="true"><i id="bar-i"></i></div>
+
+<nav id="ctrl" aria-label="Điều khiển trình chiếu">
+  <button id="b-prev" aria-label="Moment trước">‹</button>
+  <span id="ctr" class="mono">000 / 000</span>
+  <button id="b-next" aria-label="Moment tiếp theo">›</button>
+</nav>
+
+<aside id="pres" aria-label="Bảng điều khiển người thuyết trình">
+  <header>
+    <span id="p-chap" class="mono"></span>
+    <span id="p-ctr" class="mono"></span>
+  </header>
+  <h2 id="p-title"></h2>
+  <p id="p-act" class="mono"></p>
+  <h3>Lời dẫn</h3>
+  <p id="p-notes"></p>
+  <h3>Dữ kiện &amp; nguồn</h3>
+  <ul id="p-facts"></ul>
+  <h3>Moment kế tiếp</h3>
+  <p id="p-next"></p>
+  <div class="row">
+    <button id="p-prev">‹ Trước</button>
+    <button id="p-nextb">Tiếp ›</button>
+    <select id="p-jump" aria-label="Nhảy tới moment"></select>
+  </div>
+  <div class="row">
+    <button id="p-aud">Mở màn hình khán giả</button>
+    <button id="p-fs">Toàn màn hình (F)</button>
+    <button id="p-snd">Âm thanh (M): tắt</button>
+  </div>
+  <p id="p-msg" class="mono"></p>
+</aside>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
