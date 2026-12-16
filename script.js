@@ -134,7 +134,13 @@ function chat(q,a){
 }
 function show(k){k=Math.max(0,Math.min(S.length-1,k));if(k===i)return;clearTimeout(auto);i=k;render();}
 const count=()=>S[i].tour==="tl"?TL.length:S[i].tour==="museum"?WK.length:1;
-function step(n,go){clearTimeout(auto);cam(n);if(go&&n<count()-1)auto=setTimeout(()=>step(n+1,true),THOI_GIAN_MOI_TRANH*1000);}
+
+function step(n,go){
+  clearTimeout(auto);
+  cam(n);
+  if(go&&!(i===14)&&n<count()-1)
+    auto=setTimeout(()=>step(n+1,true),THOI_GIAN_MOI_TRANH*1000);
+}
 const next=()=>w<count()-1?step(w+1,true):show(i+1),prev=()=>w>0?step(w-1):show(i-1);
 function fit(){
   const port=innerHeight>innerWidth;W=port?900:1600;H=port?Math.round(Math.min(1950,Math.max(1300,900*innerHeight/innerWidth))):900;
