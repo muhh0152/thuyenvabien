@@ -1,5 +1,5 @@
 // TỐC ĐỘ PHÒNG TRƯNG BÀY (đơn vị: giây). Số càng nhỏ càng nhanh.
-const THOI_GIAN_LUOT=0.7;
+const THOI_GIAN_LUOT=0.85;
 const THOI_GIAN_MOI_TRANH=1.2;
 
 // MỖI DÒNG LÀ MỘT TRANG. t: tiêu đề, h: chữ trên màn, anh: tên file ảnh (thêm/bớt thoải mái, tối đa 6), n: lời dẫn
@@ -28,7 +28,7 @@ const S=[
 ];
 
 const CH=["Who?","Người ấy là ai?","Cuộc đời","Căn phòng nhỏ","=((((","Bảo tàng thơ (chu chu)","Di sản","Thuyền và biển","Wood bye"];
-const WK=[["Chồi biếc","choi-biec",""],["Hoa dọc chiến hào","hoa-doc-chien-hao","1968"],["Gió Lào, cát trắng","gio-lao-cat-trang","1974"],["Sân ga chiều em đi","san-ga-chieu-em-di","1984"],["Tự hát","tu-hat","1984"],["Lời ru trên mặt đất","loi-ru-tren-mat-dat",""],["Hoa cỏ may","hoa-co-may","1989"],["Trong đáy mắt trời xanh là vĩnh viễn","trong-day-mat-troi-xanh","2022"],["Bản thảo","ban-thao",""],["Thuyền và biển trong sách giáo khoa","sgk-thuyen-va-bien",""],["Giấy chứng nhận giải thưởng","giai-thuong",""],["Google Doodle 2019","doodle-2019","2019"]];
+const WK=[["Chồi biếc","choi-biec",""],["Hoa dọc chiến hào","hoa-doc-chien-hao","1968"],["Gió Lào, cát trắng","gio-lao-cat-trang","1974"],["Sân ga chiều em đi","san-ga-chieu-em-di","1984"],["Tự hát","tu-hat","1984"],["Lời ru trên mặt đất","loi-ru-tren-mat-dat",""],["Hoa cỏ may","hoa-co-may","1989"],["Trong đáy mắt trời xanh là vĩnh viễn","trong-day-mat-troi-xanh","2022"],["Chuyển thể","ban-thao",""],["Thuyền và biển trong sách giáo khoa","sgk-thuyen-va-bien",""],["Giấy chứng nhận giải thưởng","giai-thuong",""],["Google Doodle 2019","doodle-2019","2019"]];
 const TL=[["1942","Sinh ra ở Hà Đông"],["1955","Vào Đoàn Văn công, học múa"],["1959","Dự đại hội ở Vienna"],["1968","Hoa dọc chiến hào"],["1973","Kết hôn với Lưu Quang Vũ"]];
 
 const $=id=>document.getElementById(id),G=window.gsap;
