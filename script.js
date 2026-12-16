@@ -1,3 +1,7 @@
+// TỐC ĐỘ PHÒNG TRƯNG BÀY (đơn vị: giây). Số càng nhỏ càng nhanh.
+const THOI_GIAN_LUOT=0.7;
+const THOI_GIAN_MOI_TRANH=1.2;
+
 // MỖI DÒNG LÀ MỘT TRANG. t: tiêu đề, h: chữ trên màn, anh: tên file ảnh (thêm/bớt thoải mái, tối đa 6), n: lời dẫn
 const S=[
 {"ch":1,"t":"","look":"dark","h":"<div class=\"bigcur\"></div>","n":"Chờ cả lớp im lặng rồi bấm Space. Khung hỏi đáp sẽ tự gõ và tự sang trang tiêu đề."},
@@ -18,12 +22,11 @@ const S=[
 {"ch":8,"t":"Thuyền và biển","look":"violet near","h":"<p>Bài thơ in trong tập <i>Hoa dọc chiến hào</i> (1968), viết theo thể năm chữ.</p><p>Nhà thơ mở lời như đang kể một câu chuyện. Qua chuyện con thuyền và biển cả, người đọc nhận ra chuyện tình yêu.</p>","n":"Chúng ta đến với phần trọng tâm. Thể thơ năm chữ tạo nhịp ngắn, đều, giống nhịp sóng và cũng giống lời thủ thỉ. Cách mở đầu như kể chuyện khiến một cảm xúc riêng trở nên gần gũi.","anh":["sgk-thuyen-va-bien.jpg","16-b.jpg","16-c.jpg"]},
 {"ch":8,"t":"Hai hình tượng","look":"violet near","h":"<p><b>Thuyền</b> là người ra đi, khao khát khám phá, gợi hình ảnh người con trai.</p><p><b>Biển</b> rộng lớn, nhiều trạng thái, gợi tâm hồn người con gái.</p><p>Ẩn dụ và nhân hoá làm cho thuyền và biển biết hiểu, biết nhớ như con người.</p>","n":"Thuyền và biển là cặp hình ảnh không thể tách rời. Thuyền có ý nghĩa khi ra khơi, biển có ý nghĩa khi có thuyền. Đó là cách nói kín đáo về hai người yêu nhau.","anh":["17-a.jpg","17-b.jpg"]},
 {"ch":8,"t":"Hiểu nhau, giận hờn, bão tố","look":"violet storm","h":"<p>Tình yêu trong bài đi từ sự thấu hiểu đến những lúc biển thao thức, giận dữ.</p><p>Biển không phải lúc nào cũng êm. Người đang yêu cũng vậy: càng gắn bó càng dễ bất an.</p>","n":"Xuân Quỳnh không vẽ một tình yêu chỉ có ngọt ngào. Có lúc dịu dàng, có lúc ào ạt. Những biến động ấy không phủ nhận tình yêu mà cho thấy nó đang sống thật.","anh":["18-a.jpg","18-b.jpg"]},
-{"ch":8,"t":"Nỗi sợ xa cách","look":"violet far","h":"<p>Cuối bài, thiếu nhau được hình dung là nỗi đau của cả hai phía.</p><p>Lối giả định ở khổ kết đưa câu chuyện từ thuyền và biển về thẳng cái <b>tôi</b> đang yêu: mất người mình yêu cũng như biển mất thuyền.</p>","n":"Đến cuối, lớp vỏ câu chuyện gần như được gỡ ra. Người kể không còn nói chuyện của ai khác mà nói về chính mình. Đây là chỗ cảm xúc trực tiếp và mạnh nhất.","anh":["19-a.jpg","19-b.jpg"]},
-{"ch":8,"t":"Nghệ thuật kể và hát","look":"violet","h":"<ul><li>Thể năm chữ, nhịp ngắn và đều như sóng.</li><li>Ẩn dụ và nhân hoá: thuyền, biển mang tâm tư con người.</li><li>Câu hỏi tu từ và cấu trúc lặp làm nỗi lo âu rõ hơn.</li><li>Tự sự đi cùng trữ tình: kể chuyện để nói lòng mình.</li></ul>","n":"Tóm lại về nghệ thuật có bốn điểm. Điều đáng quý là chúng không phô trương: người đọc trước hết nghe một câu chuyện, rồi mới nhận ra đó là tiếng lòng.","anh":["ban-thao.jpg","20-b.jpg"]},
-{"ch":8,"t":"Biển của Xuân Diệu và Xuân Quỳnh","h":"<table><tr><th></th><th>Xuân Diệu, <i>Biển</i></th><th>Xuân Quỳnh, <i>Thuyền và biển</i></th></tr><tr><td>Người yêu</td><td>Anh ví mình với sóng, em với bờ cát</td><td>Con trai là thuyền, con gái là biển</td></tr><tr><td>Giọng điệu</td><td>Nồng nàn, dồn dập, chủ động bày tỏ</td><td>Thủ thỉ, tự sự, nhiều trăn trở</td></tr><tr><td>Mối bận tâm</td><td>Được yêu trọn vẹn, không thôi</td><td>Thấu hiểu và nỗi lo xa cách</td></tr></table>","n":"Xuân Diệu cũng mượn biển để nói tình yêu. Cái tôi của ông sôi nổi, muốn gắn bó đến tận cùng. Xuân Quỳnh lại đi từ lời kể nhỏ nhẹ đến nỗi lo mất nhau. Đây là hai cá tính thơ khác nhau, không phải ai yêu nhiều hơn ai.","anh":["21-a.jpg","xuan-quynh-portrait.jpg"]},
-{"ch":9,"t":"Những khoảnh khắc","tour":"album","n":"Trước khi chia tay, mời các bạn nhìn lại một vài hình ảnh."},
-{"ch":9,"t":"Biển vẫn còn đó","look":"dark end near","h":"<p>Một cuộc đời có thể khép lại.<br>Nhưng những rung động thì còn ở lại.</p><p>Xuân Quỳnh, 1942–1988</p><p>Xin cảm ơn thầy cô và các bạn.</p>","n":"Xuân Quỳnh sống chưa đầy 46 năm, nhiều vất vả, nhưng để lại những câu thơ rất thật về yêu và được yêu. Mong rằng sau hôm nay, khi nhìn ra biển, các bạn sẽ nhớ đến con thuyền của chị. Xin cảm ơn."}
+{"ch":8,"bg":21,"t":"Biển của Xuân Diệu và Xuân Quỳnh","h":"<table><tr><th></th><th>Xuân Diệu, <i>Biển</i></th><th>Xuân Quỳnh, <i>Thuyền và biển</i></th></tr><tr><td>Người yêu</td><td>Anh ví mình với sóng, em với bờ cát</td><td>Con trai là thuyền, con gái là biển</td></tr><tr><td>Giọng điệu</td><td>Nồng nàn, dồn dập, chủ động bày tỏ</td><td>Thủ thỉ, tự sự, nhiều trăn trở</td></tr><tr><td>Mối bận tâm</td><td>Được yêu trọn vẹn, không thôi</td><td>Thấu hiểu và nỗi lo xa cách</td></tr></table>","n":"Xuân Diệu cũng mượn biển để nói tình yêu. Cái tôi của ông sôi nổi, muốn gắn bó đến tận cùng. Xuân Quỳnh lại đi từ lời kể nhỏ nhẹ đến nỗi lo mất nhau. Đây là hai cá tính thơ khác nhau, không phải ai yêu nhiều hơn ai.","anh":["21-a.jpg","xuan-quynh-portrait.jpg"]},
+{"ch":9,"bg":22,"t":"Những khoảnh khắc","tour":"album","n":"Trước khi chia tay, mời các bạn nhìn lại một vài hình ảnh."},
+{"ch":9,"bg":23,"t":"Biển vẫn còn đó","look":"dark end near","h":"<p>Một cuộc đời có thể khép lại.<br>Nhưng những rung động thì còn ở lại.</p><p>Xuân Quỳnh, 1942–1988</p><p>Xin cảm ơn thầy cô và các bạn.</p>","n":"Xuân Quỳnh sống chưa đầy 46 năm, nhiều vất vả, nhưng để lại những câu thơ rất thật về yêu và được yêu. Mong rằng sau hôm nay, khi nhìn ra biển, các bạn sẽ nhớ đến con thuyền của chị. Xin cảm ơn."}
 ];
+
 const CH=["Who?","Người ấy là ai?","Cuộc đời","Căn phòng nhỏ","=((((","Bảo tàng thơ (chu chu)","Di sản","Thuyền và biển","Wood bye"];
 const WK=[["Chồi biếc","choi-biec",""],["Hoa dọc chiến hào","hoa-doc-chien-hao","1968"],["Gió Lào, cát trắng","gio-lao-cat-trang","1974"],["Sân ga chiều em đi","san-ga-chieu-em-di","1984"],["Tự hát","tu-hat","1984"],["Lời ru trên mặt đất","loi-ru-tren-mat-dat",""],["Hoa cỏ may","hoa-co-may","1989"],["Trong đáy mắt trời xanh là vĩnh viễn","trong-day-mat-troi-xanh","2022"],["Bản thảo","ban-thao",""],["Thuyền và biển trong sách giáo khoa","sgk-thuyen-va-bien",""],["Giấy chứng nhận giải thưởng","giai-thuong",""],["Google Doodle 2019","doodle-2019","2019"]];
 const TL=[["1942","Sinh ra ở Hà Đông"],["1955","Vào Đoàn Văn công, học múa"],["1959","Dự đại hội ở Vienna"],["1968","Hoa dọc chiến hào"],["1973","Kết hôn với Lưu Quang Vũ"]];
@@ -59,7 +62,7 @@ function collage(list,p){
   return list.length?`<div class="shots n${Math.min(list.length,6)}">${list.slice(0,6).map(f=>`<figure data-n="Ảnh ${f}">${img(f)}</figure>`).join("")}</div>`:"";
 }
 function render(){
-  const s=S[i],n=String(i+1).padStart(2,"0"),old=slide.querySelector("[data-fly]");
+  const s=S[i],n=String(s.bg||i+1).padStart(2,"0"),old=slide.querySelector("[data-fly]");
   const from=old&&{t:old.textContent,r:old.getBoundingClientRect(),f:parseFloat(getComputedStyle(old).fontSize)};
   timers.forEach(clearTimeout);timers=[];stage.querySelectorAll(".fly").forEach(e=>e.remove());
   stage.className=(s.look||"")+(H>W?" port":"")+(calm?" calm":"");
@@ -111,7 +114,7 @@ function kinetic(h){
   h.classList.add("ca");
 }
 function cam(n){
-  w=n;const d=calm||!G?0:2.2;
+  w=n;const d=calm||!G?0:THOI_GIAN_LUOT;
   const trk=$("trk");
   if(trk){const y=$("yr"),o={v:+y.textContent};
     G?G.to(trk,{x:-n*460,duration:d*.7,ease:"power3.inOut"}):trk.style.transform=`translateX(${-n*460}px)`;
@@ -131,7 +134,7 @@ function chat(q,a){
 }
 function show(k){k=Math.max(0,Math.min(S.length-1,k));if(k===i)return;clearTimeout(auto);i=k;render();}
 const count=()=>S[i].tour==="tl"?TL.length:S[i].tour==="museum"?WK.length:1;
-function step(n,go){clearTimeout(auto);cam(n);if(go&&n<count()-1)auto=setTimeout(()=>step(n+1,true),3200);}
+function step(n,go){clearTimeout(auto);cam(n);if(go&&n<count()-1)auto=setTimeout(()=>step(n+1,true),THOI_GIAN_MOI_TRANH*1000);}
 const next=()=>w<count()-1?step(w+1,true):show(i+1),prev=()=>w>0?step(w-1):show(i-1);
 function fit(){
   const port=innerHeight>innerWidth;W=port?900:1600;H=port?Math.round(Math.min(1950,Math.max(1300,900*innerHeight/innerWidth))):900;
