@@ -64,7 +64,7 @@ wk:["Wikiwand: Xuân Quỳnh","https://wikiwand.com/vi/articles/Xu%C3%A2n_Qu%E1%
 nd:["Nhân Dân: sống tức là phải viết","https://nhandan.vn/xuan-quynh-song-tuc-la-phai-viet-post256742.html"]};
 // [chương, hành động trên màn hình, nguồn]
 const M=[[1,"Câu hỏi và câu trả lời được gõ dần (kịch bản dựng sẵn)",""],[1,"Nhiễu hình, hạt vàng rơi xuống thành biển, tiêu đề hiện","" ],[2,"Chân dung và tiểu sử","sgk"],[2,"Chuyện tự học","tu"],[2,"Ba mốc đầu đời","my"],[3,"Sơ đồ quan hệ","con vn"],[3,"Riêng về Tố Uyên","con"],[3,"Ảnh chung","tinh vn"],[4,"Dựng sàn, tường, đồ đạc","tinh"],[4,"Máy quay tiến đến bàn viết","tinh"],[5,"Biển tối, thuyền xa. Dừng im lặng","sgk"],[6,"Bảng các tập thơ","wk nd"],[6,"Hai giải thưởng","wk"],[7,"Các khung tranh tiến ra","wk"],[7,"Một khung bước ra phía trước","wk"],[8,"Thuyền xuất hiện gần","sgk"],[8,"Hai hình tượng","sgk"],[8,"Sóng động mạnh","sgk"],[8,"Thuyền nhỏ, xa","sgk"],[8,"Bốn thủ pháp","sgk"],[8,"Bảng đối chiếu",""],[9,"Trở lại biển đêm, lời cảm ơn",""]];
-const CH=["Thức tỉnh","Người phụ nữ sau trang viết","Cuộc đời chị đã sống","Căn phòng nhỏ","Chương cuối","Di sản","Bảo tàng thơ","Thuyền và biển","Biển vĩnh hằng"];
+const CH=["Who?","Người ấy là ai?","Cuộc đời","Căn phòng nhỏ","=((((","Di sản","Bảo tàng thơ               (chu chu)","Thuyền và biển","Wood bye"];
 const WORKS=[["Chồi biếc","1963","choi-biec.jpg"],["Hoa dọc chiến hào","1968","hoa-doc-chien-hao.jpg"],["Gió Lào, cát trắng","1974","gio-lao-cat-trang.jpg"],["Hoa cỏ may","1989","hoa-co-may.jpg"]];
 
 const $=id=>document.getElementById(id), aud=location.search.includes("audience"), G=window.gsap;
