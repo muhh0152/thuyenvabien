@@ -1,6 +1,6 @@
 // TỐC ĐỘ PHÒNG TRƯNG BÀY (đơn vị: giây). Số càng nhỏ càng nhanh.
 const THOI_GIAN_LUOT=0.85;
-const THOI_GIAN_MOI_TRANH=1.2;
+const THOI_GIAN_MOI_TRANH=2.8;
 
 // MỖI DÒNG LÀ MỘT TRANG. t: tiêu đề, h: chữ trên màn, anh: tên file ảnh (thêm/bớt thoải mái, tối đa 6), n: lời dẫn
 const S=[
