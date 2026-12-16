@@ -1,59 +1,22 @@
-# Thuyền và biển – Xuân Quỳnh
+# Thuyền và biển – Xuân Quỳnh (23 trang)
 
-## 1. Tổng quan
-22 moment, 9 chương. Theo yêu cầu 15–30 moment (thay cho 60–70 trong bản đề bài).
+## Điều khiển
+Máy tính: Space, phím mũi tên, PageUp/PageDown (bút trình chiếu), lăn chuột, Home/End.
+Điện thoại: vuốt trái hoặc lên để sang trang, vuốt phải hoặc xuống để lùi. Bấm vào ảnh để phóng to.
 
-## 2. Cấu trúc
-`index.html`, `style.css`, `script.js`, `README.md`. Ảnh đặt cùng thư mục.
+## Cách bỏ ảnh
+1. Để ảnh cùng thư mục với index.html (không tạo thư mục con).
+2. Đặt tên đúng như chữ ghi trên khung trống, ví dụ `05-a.jpg`. Nhận jpg, jpeg, png, webp.
+3. Muốn thêm ảnh cho một trang: mở script.js, thêm tên file vào mục `anh` của trang đó (tối đa 6), ví dụ "anh":["05-a.jpg","05-b.jpg","05-c.jpg"].
+4. Ảnh nền cả trang (tùy chọn): `bg-03.jpg` đến `bg-23.jpg`.
+5. Bìa phòng trưng bày: choi-biec, hoa-doc-chien-hao, gio-lao-cat-trang, san-ga-chieu-em-di, tu-hat, loi-ru-tren-mat-dat, hoa-co-may, trong-day-mat-troi-xanh, ban-thao, sgk-thuyen-va-bien, giai-thuong, doodle-2019.
+Trang "Những khoảnh khắc" tự gom mọi ảnh đã có.
 
-## 3. Ảnh (chưa kèm trong bộ file)
-| File | Nội dung | Nguồn | Giấy phép | Dùng ở |
-|---|---|---|---|---|
-| `xuan-quynh-portrait.jpg` | Chân dung Xuân Quỳnh | chưa có | chưa có | Trang 3 |
-| `to-uyen.jpg` | Tố Uyên | chưa có | chưa có | Trang 7 |
-| `xuan-quynh-luu-quang-vu.jpg` | Xuân Quỳnh và Lưu Quang Vũ | chưa có | chưa có | Trang 8 |
-| `choi-biec.jpg` | Bìa Chồi biếc | chưa có | chưa có | Bảo tàng |
-| `hoa-doc-chien-hao.jpg` | Bìa Hoa dọc chiến hào | chưa có | chưa có | Bảo tàng |
-| `gio-lao-cat-trang.jpg` | Bìa Gió Lào, cát trắng | chưa có | chưa có | Bảo tàng |
-| `hoa-co-may.jpg` | Bìa Hoa cỏ may | chưa có | chưa có | Bảo tàng |
+## Xem trên điện thoại
+Đưa cả thư mục (kèm ảnh) lên một dịch vụ lưu trang tĩnh như GitHub Pages hoặc Netlify Drop, rồi mở đường link. Cần có mạng.
 
-Thiếu ảnh chân dung thì trang chỉ còn chữ; thiếu bìa thì hiện bìa dựng có ghi "minh hoạ".
+## Sửa chữ
+Mỗi dòng trong mảng `S` ở đầu script.js là một trang; `n` là lời dẫn (không hiện trên màn hình). Tên chương nằm ở `CH`.
 
-## 4. Công nghệ
-HTML, CSS, JavaScript; GSAP 3.12.5 và Three.js r128 từ cdnjs (cần mạng); postMessage đồng bộ hai cửa sổ; WebAudio tạo tiếng sóng. Font Arial, Times New Roman.
-
-## 5. Chạy
-Mở `index.html` bằng Chrome hoặc Edge.
-
-## 6–7. Màn người nói và khán giả
-Bấm P, rồi "Mở màn hình khán giả". Cửa sổ cũ thành màn người nói; kéo cửa sổ mới sang máy chiếu (chế độ Extend) và bấm F. Chỉ có một màn hình: bấm F và không mở bảng người nói khi đang chiếu.
-
-## 8. Phím
-Space / → tiếp, ← lùi, Home / End, P bảng người nói, F toàn màn hình, M âm thanh, Esc đóng bảng.
-
-## 9–11. Sửa nội dung
-Lời dẫn là trường `n` trong `script.js`. Thêm moment: thêm một mục vào `S` và một dòng cùng vị trí vào `M` (chương, hành động, nguồn). Thay ảnh: giữ nguyên tên file hoặc đổi `img`, `WORKS`.
-
-## 12. Nguồn ảnh
-Chưa có. Ghi vào bảng ở mục 3 khi thêm ảnh.
-
-## 13. Nguồn dữ kiện
-- Nhân Dân: Những ô cửa ký ức: https://nhandan.vn/nhung-o-cua-ky-uc-post1008044.html
-- Znews: con trai kể về Xuân Quỳnh: https://znews.vn/con-trai-xuan-quynh-ke-ve-me-va-chuyen-voi-duong-vu-post1680286.html
-- VietnamPlus: ký ức những người con: https://www.vietnamplus.vn/gap-lai-xuan-quynh-luu-quang-vu-trong-ky-uc-xuc-dong-cua-nhung-nguoi-con-post1133334.vnp
-- Znews: mối tình XQ và LQV (phòng 6 m²): https://znews.vn/moi-tinh-xuan-quynh-luu-quang-vu-post1362331.html
-- Loigiaihay: tiểu sử, Thuyền và biển: https://loigiaihay.com/thuyen-va-bien-a138773.html
-- Mytour: tiểu sử (nguồn yếu, cần đối chiếu): https://mytour.vn/vi/blog/bai-viet/nha-van-xuan-quynh.html
-- Wikiwand: Xuân Quỳnh: https://wikiwand.com/vi/articles/Xu%C3%A2n_Qu%E1%BB%B3nh
-- Nhân Dân: sống tức là phải viết: https://nhandan.vn/xuan-quynh-song-tuc-la-phai-viet-post256742.html
-
-Cần đối chiếu thêm: mốc 1955 và 1959 (nguồn yếu), năm in các tập thơ, giải thưởng 2001 và 2017, ngày sinh. Chuyện Xuân Quỳnh giúp chồng cũ tìm bạn đời mới: chưa tìm thấy nguồn, không đưa vào.
-
-## 14. Trình duyệt
-Đã thử trên Chromium. Chưa thử Edge, Firefox, Safari, điện thoại.
-
-## 15. Giới hạn
-Chưa có ảnh; bảo tàng là 2.5D bằng CSS; phòng 3D dựng khối đơn giản; chưa có nhạc; chưa thử máy chiếu thật.
-
-## 16. Tập dượt
-Chạy hết bài chỉ bằng Space và ←, đọc lời dẫn thành tiếng và bấm giờ. Dừng vài giây ở trang 11.
+## Lưu ý
+Dữ kiện nên đối chiếu trước khi trình bày, nhất là các mốc 1955, 1959, năm in các tập thơ và giải thưởng. Ảnh lấy trên mạng nhớ ghi nguồn.
