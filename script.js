@@ -1,7 +1,7 @@
 // Mỗi phần tử là một trang. c: phần, t: tiêu đề, h: nội dung, n: lời dẫn,
 // img: ảnh đặt cạnh index.html, look: "dark|violet|cover|end|storm|far|near"
 const S=[
-{c:"Mở đầu",look:"dark",t:"",h:'<div class="chat"><p>Hãy cho tôi biết về một người phụ nữ đã biến những rung động của trái tim thành thơ ca.</p><p>Đó là Xuân Quỳnh, người viết về tình yêu và mái ấm bằng tiếng nói chân thành, nữ tính.</p></div>',
+{c:"Mở đầu",look:"dark",t:"",h:'<div class="chat"><p>Bà hoàng thơ tình của văn học Việt Nam</p><p>∞% chính là Xuân Quỳnh!! Uy tín! Không trượt đi đâu được.</p></div>',
 n:"Kính chào thầy cô và các bạn. Trước khi bắt đầu, mình thử hỏi một câu: ai là người phụ nữ đã biến những rung động của trái tim thành thơ? Câu trả lời dẫn chúng ta đến với Xuân Quỳnh."},
 {c:"Mở đầu",look:"dark cover near",t:"Thuyền và biển",h:"<p>Xuân Quỳnh (1942–1988)<br>Một hành trình qua cuộc đời và thơ ca</p>",
 n:"Bài trình bày hôm nay đi qua ba chặng: con người và cuộc đời Xuân Quỳnh, sự nghiệp của chị, và cuối cùng là bài thơ Thuyền và biển."},
