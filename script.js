@@ -46,12 +46,12 @@ S[4].n="Cả hai đều từng đổ vỡ trước khi đến với nhau. Xin đ
 S[5].h="<p>Tố Uyên là người vợ đầu của Lưu Quang Vũ và là mẹ của Lưu Minh Vũ.</p><p>Sau này, Minh Vũ sống cùng cha, Xuân Quỳnh và em Quỳnh Thơ.</p>";
 S[5].n="Chúng ta nhắc đến bà Tố Uyên để câu chuyện gia đình được đầy đủ và công bằng, không phải để phán xét ai. Con trai của bà, Lưu Minh Vũ, lớn lên trong mái nhà có cả Xuân Quỳnh.";
 S[15].h=S[15].h.replace("Anh xin làm sóng, em là bờ cát","Anh ví mình với sóng, em với bờ cát");
-S[7].h='<div class="room"></div><p class="tag">Hình dựng minh hoạ, không phải ảnh tư liệu. Gia đình từng ở căn phòng chỉ khoảng 6 m² trên phố Huế, Hà Nội.</p>';S[7].t="Căn phòng 6 m²";S[7].cam=0;
+S[7].h='<div class="room"></div><p class="tag"> Gia đình từng ở căn phòng chỉ khoảng 6 m² trên phố Huế, Hà Nội.</p>';S[7].t="Căn phòng 6 m²";S[7].cam=0;
 // Thêm trang (chèn từ cuối lên)
 S.splice(15,0,{c:"Thuyền và biển",look:"violet",t:"Nghệ thuật kể và hát",h:"<ul><li>Thể năm chữ, nhịp ngắn và đều như sóng.</li><li>Ẩn dụ và nhân hoá: thuyền, biển mang tâm tư con người.</li><li>Câu hỏi tu từ và cấu trúc lặp làm nỗi lo âu rõ hơn.</li><li>Tự sự đi cùng trữ tình: kể chuyện để nói lòng mình.</li></ul>",n:"Tóm lại về nghệ thuật có bốn điểm. Điều đáng quý là chúng không phô trương: người đọc trước hết nghe một câu chuyện, rồi mới nhận ra đó là tiếng lòng."});
-S.splice(11,0,{c:"Bảo tàng",t:"Phòng trưng bày thơ",h:"",hall:-1,n:"Mời các bạn bước vào một phòng trưng bày nhỏ. Mỗi khung là một chặng thơ của Xuân Quỳnh. Đây là bìa dựng minh hoạ, không phải bìa gốc."},
+S.splice(11,0,{c:"Bảo tàng",t:"Phòng trưng bày thơ",h:"",hall:-1,n:"Mời các bạn bước vào một phòng trưng bày nhỏ. Mỗi khung là một chặng thơ của Xuân Quỳnh. "},
 {c:"Bảo tàng",t:"Đến gần một tác phẩm",h:"",hall:1,n:"Ta dừng trước Hoa dọc chiến hào, in năm 1968. Đây chính là tập thơ có bài Thuyền và biển, điểm đến của chúng ta."});
-S.splice(8,0,{c:"Gia đình",t:"Một góc để viết",h:'<div class="room"></div><p class="tag">Hình dựng minh hoạ. Ăn, ngủ, chăm con và viết trong cùng một chỗ.</p>',cam:1,n:"Hãy nhìn gần hơn vào chiếc bàn nhỏ. Sự ấm áp trong thơ Xuân Quỳnh được giữ gìn giữa rất nhiều thiếu thốn."});
+S.splice(8,0,{c:"Gia đình",t:"Một góc để viết",h:'<div class="room"></div><p class="tag"> Ăn, ngủ, chăm con và viết trong cùng một chỗ.</p>',cam:1,n:"Hãy nhìn gần hơn vào chiếc bàn nhỏ. Sự ấm áp trong thơ Xuân Quỳnh được giữ gìn giữa rất nhiều thiếu thốn."});
 S.splice(3,0,{c:"Cuộc đời",t:"Người tự học",h:"<p>Theo hồi ức của con trai Lưu Tuấn Anh, Xuân Quỳnh chỉ học hết lớp 4.</p><p>Chị tự học tiếng Việt qua đọc và viết, học tiếng Pháp bằng sách và từ điển.</p>",n:"Một chi tiết ít người biết, theo lời con trai chị: Xuân Quỳnh chỉ học đến lớp 4, nhưng bền bỉ tự học, kể cả tiếng Pháp. Vì thế chị rất coi trọng việc học của các con."});
 
 const SRC={tu:["Nhân Dân: Những ô cửa ký ức","https://nhandan.vn/nhung-o-cua-ky-uc-post1008044.html"],
