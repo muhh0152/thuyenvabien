@@ -14,8 +14,21 @@
     <path class="w1" d="M-200 110Q-100 80 0 110T200 110T400 110T600 110T800 110T1000 110T1200 110T1400 110T1600 110T1800 110V260H-200Z"/>
     <path class="w2" d="M-200 160Q-100 130 0 160T200 160T400 160T600 160T800 160T1000 160T1200 160T1400 160T1600 160T1800 160V260H-200Z"/>
   </svg>
-  <footer><span id="chap"></span><span><button id="prev" aria-label="Trang trước">‹</button> <span id="num"></span> <button id="next" aria-label="Trang sau">›</button> <button id="notes">Lời dẫn (N)</button> <button id="full">Toàn màn hình (F)</button></span></footer>
+  <div id="bar"></div>
+  <footer><span id="chap"></span><span><button id="prev" aria-label="Trang trước">‹</button> <span id="num"></span> <button id="next" aria-label="Trang sau">›</button> <button id="notes">Người nói (P)</button> <button id="full">Toàn màn hình (F)</button></span></footer>
 </main>
+<aside id="pres">
+  <p id="p-head"></p><h2 id="p-title"></h2><p id="p-act"></p>
+  <h3>Lời dẫn</h3><p id="p-notes"></p>
+  <h3>Kế tiếp</h3><p id="p-next"></p><img id="p-img" alt="Ảnh của moment này" onerror="this.hidden=true">
+  <h3>Nguồn</h3><ul id="p-src"></ul>
+  <p><button id="p-prev">‹ Lùi</button><button id="p-nextb">Tiếp ›</button><select id="p-jump" aria-label="Nhảy tới moment"></select></p>
+  <p><button id="p-aud">Mở màn hình khán giả</button><button id="p-fs">Toàn màn hình</button><button id="p-calm">Hiệu ứng: đủ</button></p>
+  <p><button id="p-snd">Âm thanh (M): tắt</button><input id="vol" type="range" max="100" value="40" aria-label="Âm lượng"></p>
+  <p id="p-msg"></p>
+</aside>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <script src="script.js"></script>
 </body>
 </html>

@@ -34,3 +34,24 @@ footer{position:absolute;left:40px;right:40px;bottom:16px;display:flex;justify-c
 button{font:inherit;background:none;border:0;color:inherit;cursor:pointer;padding:4px 10px}
 button:focus-visible{outline:2px solid var(--ac)}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+#slide.in{animation:none}
+#bar{position:absolute;left:0;bottom:0;height:3px;background:var(--ac);z-index:3}
+.calm *{animation:none!important;transition:none!important}
+.glitch #slide{animation:gl .4s steps(2)}@keyframes gl{50%{transform:translateX(12px);filter:hue-rotate(70deg)}}
+.dust{position:absolute;left:0;top:0;width:6px;height:6px;border-radius:50%;background:#d2ae6a}
+.map{display:flex;align-items:center;gap:12px;margin-bottom:40px;text-align:center}
+.map b{border:1px solid var(--ac);padding:16px;flex:1}.map small{display:block;font-weight:400;font-size:19px}.map i{font-size:19px;color:var(--ac)}
+.room{height:430px;display:flex;justify-content:center}.tag{font-size:22px;text-align:center}
+.hall{display:flex;justify-content:space-around;perspective:900px;margin-bottom:24px}
+.art{text-align:center;font-size:18px;transition:transform 1s}
+.art>div{position:relative;width:240px;height:350px;border:12px solid #fff;box-shadow:0 14px 30px #0004;background:#6d5a7c;color:#fff;display:flex;flex-direction:column;justify-content:center;padding:16px;font:32px/1.2 "Times New Roman",serif}
+.art img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.art.on{transform:scale(1.12)}.art.off{opacity:.4;transform:rotateY(18deg) scale(.88)}
+#pres{display:none;position:fixed;right:0;top:0;bottom:0;width:min(440px,100%);overflow:auto;padding:20px;background:#17151f;color:#f3efe6;font:15px/1.55 Arial,sans-serif;z-index:5}
+#pres h2{font:26px "Times New Roman",serif;margin:8px 0}#pres h3{font-size:14px;color:#d2ae6a;margin:14px 0 4px}
+#pres ul{padding-left:18px}#pres a{color:inherit}#pres img{max-height:120px;margin-top:8px}
+#pres button,#pres select{border:1px solid #666;margin:8px 6px 0 0;padding:5px 9px;max-width:100%;color:inherit;background:#17151f}
+.show #pres{display:block}
+.presenter #pres{width:100%;padding:28px 12vw;font-size:18px}.presenter #stage{display:none}
+.aud #pres,.aud footer button{display:none}
+.tag{max-width:none}.room canvas{flex:none;width:1000px!important}
