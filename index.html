@@ -3,49 +3,19 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>THUYỀN VÀ BIỂN — Xuân Quỳnh</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=DM+Mono&display=swap" rel="stylesheet">
+<title>Thuyền và biển | Xuân Quỳnh</title>
 <link rel="stylesheet" href="style.css">
 </head>
-<body class="v-single" data-th="ink">
-<canvas id="sea" aria-hidden="true"></canvas>
-<div id="leak" aria-hidden="true"></div>
-<div id="ghost" aria-hidden="true"></div>
-<main id="stage" aria-live="polite"><div id="content"></div></main>
-<div id="flare" aria-hidden="true"></div>
-<div id="bar" aria-hidden="true"><i id="bar-i"></i></div>
-<nav id="ctrl" aria-label="Điều khiển trình chiếu">
-  <button id="b-prev" aria-label="Lùi">‹</button>
-  <button id="b-next" aria-label="Tiếp">›</button>
-</nav>
-
-<aside id="pres" aria-label="Bảng điều khiển người thuyết trình">
-  <header><span id="p-chap" class="mono"></span><span id="p-ctr" class="mono"></span></header>
-  <h2 id="p-title"></h2>
-  <p id="p-act" class="mono"></p>
-  <h3>Lời dẫn</h3>
-  <p id="p-notes"></p>
-  <h3>Dữ kiện &amp; nguồn</h3>
-  <ul id="p-facts"></ul>
-  <h3>Kế tiếp</h3>
-  <p id="p-next"></p>
-  <div class="row">
-    <button id="p-prev">‹ Lùi</button>
-    <button id="p-nextb">Tiếp ›</button>
-    <button id="p-auto">Tự chạy cảnh này (A)</button>
-    <select id="p-jump" aria-label="Nhảy tới"></select>
-  </div>
-  <div class="row">
-    <button id="p-aud">Mở màn hình khán giả</button>
-    <button id="p-fs">Toàn màn hình (F)</button>
-    <button id="p-snd">Âm thanh (M): tắt</button>
-  </div>
-  <p id="p-msg" class="mono"></p>
-</aside>
-
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<body>
+<main id="stage">
+  <section id="slide" aria-live="polite"></section>
+  <svg id="sea" viewBox="0 0 1600 260" aria-hidden="true">
+    <g id="boat"><path d="M0 40H120L96 66H24Z"/><path d="M62 36V-52L112 36Z"/><path d="M54 36V-30L18 36Z"/></g>
+    <path class="w1" d="M-200 110Q-100 80 0 110T200 110T400 110T600 110T800 110T1000 110T1200 110T1400 110T1600 110T1800 110V260H-200Z"/>
+    <path class="w2" d="M-200 160Q-100 130 0 160T200 160T400 160T600 160T800 160T1000 160T1200 160T1400 160T1600 160T1800 160V260H-200Z"/>
+  </svg>
+  <footer><span id="chap"></span><span><button id="prev" aria-label="Trang trước">‹</button> <span id="num"></span> <button id="next" aria-label="Trang sau">›</button> <button id="notes">Lời dẫn (N)</button> <button id="full">Toàn màn hình (F)</button></span></footer>
+</main>
 <script src="script.js"></script>
 </body>
 </html>
