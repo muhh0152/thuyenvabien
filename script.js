@@ -68,7 +68,7 @@ function render(){
   stage.className=(s.look||"")+(H>W?" port":"")+(calm?" calm":"");
   if(G){G.killTweensOf(slide);G.set(slide,{clearProps:"transform"});}
   let h=s.h||"",shots=collage(s.anh||[]);
-  if(s.q)h='<div class="win"><header><u></u><u></u><u></u> Trợ lý văn học</header><p class="me"></p><div class="dots"><u></u><u></u><u></u></div><p class="bot"></p><footer>Nhập câu hỏi… <span>↑</span></footer></div>';
+  if(s.q)h='<div class="win"><header><u></u><u></u><u></u>NamousAI</header><p class="me"></p><div class="dots"><u></u><u></u><u></u></div><p class="bot"></p><footer>Nhập câu hỏi… <span>↑</span></footer></div>';
   if(s.tour==="tl")h=`<div class="tl"><b id="yr">1942</b><div id="trk">${TL.map(([y,t])=>`<div><b>${y}</b><p>${t}</p></div>`).join("")}</div></div>`;
   if(s.tour==="museum")h=`<div class="museum"><div id="hall">${WK.map(([t,f,y])=>`<figure class="gf"><div><b>${t}</b>${img(f+".jpg")}</div><figcaption>${t} ${y}</figcaption></figure>`).join("")}</div></div>`;
   if(s.tour==="album"){
